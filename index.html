@@ -401,6 +401,12 @@
     border-radius: 3px;
   }
 
+  .housing .stack-tag { color: #aaa; }
+  .housing .project-header { gap: 12px; }
+  .project-actions { display: flex; gap: 20px; margin-top: 1rem; }
+  .project-actions a { color: #b9afff; font: 13px var(--mono); padding: 6px 0; text-decoration: none; }
+  .project-actions a:hover, .project-actions a:focus-visible { text-decoration: underline; }
+
   .project-placeholder {
     background: var(--bg-subtle);
     border: 1px dashed var(--border);
@@ -656,6 +662,43 @@
   <div class="section-label">03 — projects</div>
   <h2 class="section-title fade-in">What I've built</h2>
   <div class="projects-grid fade-in">
+
+    <article class="project-card housing">
+      <div class="project-header">
+        <h3 class="project-title">Bengaluru Flat Price Explorer</h3>
+        <span class="project-status">live</span>
+      </div>
+      <p class="project-desc">Compare the same flat across 55 Bengaluru localities. Adjust the area, BHK and bathrooms to see estimates in lakhs or crores and the rate per square foot. The model reduced average absolute error by 27% against a single price-per-square-foot baseline.</p>
+      <div class="project-stack">
+        <span class="stack-tag">Python</span>
+        <span class="stack-tag">pandas</span>
+        <span class="stack-tag">NumPy</span>
+        <span class="stack-tag">JavaScript</span>
+      </div>
+      <div class="project-actions">
+        <a href="/bengaluru-house-prices/" aria-label="Live demo for Bengaluru Flat Price Explorer">Live demo ↗</a>
+        <a href="https://github.com/Rishi1v/bengaluru-house-prices" aria-label="GitHub code for Bengaluru Flat Price Explorer">GitHub ↗</a>
+      </div>
+    </article>
+
+    <article class="project-card housing">
+      <div class="project-header">
+        <h3 class="project-title">Ames House Price Predictor</h3>
+        <span class="project-status">live</span>
+      </div>
+      <p class="project-desc">How well can six features predict a home’s sale price? On 341 sales from 2010 in Ames, Iowa, ridge regression cut average absolute error by 62% compared with predicting the same median price for every home.</p>
+      <div class="project-stack">
+        <span class="stack-tag">Python</span>
+        <span class="stack-tag">pandas</span>
+        <span class="stack-tag">NumPy</span>
+        <span class="stack-tag">JavaScript</span>
+      </div>
+      <div class="project-actions">
+        <a href="/ames-house-prices/" aria-label="Live demo for Ames House Price Predictor">Live demo ↗</a>
+        <a href="https://github.com/Rishi1v/ames-house-prices" aria-label="GitHub code for Ames House Price Predictor">GitHub ↗</a>
+      </div>
+    </article>
+
 
     <a href="#" class="project-card">
       <div class="project-header">
