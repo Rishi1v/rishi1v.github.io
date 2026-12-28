@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rishit Vatish — AI/ML Enthusiast & Developer</title>
+<meta name="description" content="Explore Rishit Vatish’s interactive housing price models, Python projects and Kaggle certificates.">
+<title>Rishit Vatish — AI/ML Student & Developer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -17,8 +18,8 @@
     --border: #222222;
     --border-hover: #333333;
     --text-primary: #f0f0f0;
-    --text-secondary: #888888;
-    --text-muted: #444444;
+    --text-secondary: #aaa;
+    --text-muted: #858585;
     --accent: #7c6dfa;
     --accent-dim: #7c6dfa22;
     --accent-glow: #7c6dfa15;
@@ -518,6 +519,23 @@
     transform: translateY(0);
   }
 
+  .credentials { border: 1px solid var(--border); border-radius: 10px; background: var(--bg-card); }
+  .credential { display: flex; align-items: center; justify-content: space-between; gap: .6rem; padding: 1.25rem; color: var(--text-primary); text-decoration: none; }
+  .credential + .credential { border-top: 1px solid var(--border); }
+  .credential strong { font-size: 15px; font-weight: 500; }
+  .credential time { display: block; margin-top: .25rem; color: var(--text-secondary); font: 12px var(--mono); }
+  .verify { font: 12px var(--mono); color: #b9afff; }
+  .credential:is(:hover, :focus-visible) { background: var(--accent-glow); }
+  .credential:is(:hover, :focus-visible) .verify { text-decoration: underline; }
+  @media (max-width: 520px) {
+    nav { flex-direction: column; gap: .4rem; }
+    nav .nav-links { width: 100%; justify-content: space-between; gap: .2rem; }
+    .nav-links a { font-size: clamp(10px, 3vw, 13px); }
+    .credential { flex-direction: column; align-items: flex-start; }
+    section[id] { scroll-margin-top: 2rem; }
+    .contact-link { overflow-wrap: anywhere; max-width: 100%; padding-inline: .5rem; }
+  }
+
   /* MOBILE */
   @media (max-width: 640px) {
     nav { padding: 1rem 1.25rem; }
@@ -537,21 +555,22 @@
 <body>
 
 <nav>
-  <a href="#" class="nav-logo">rv.dev</a>
+  <a href="#home" class="nav-logo">rv.dev</a>
   <ul class="nav-links">
     <li><a href="#about">about</a></li>
     <li><a href="#skills">skills</a></li>
     <li><a href="#projects">projects</a></li>
+    <li><a href="#certificates">certificates</a></li>
     <li><a href="#contact">contact</a></li>
   </ul>
 </nav>
 
 <!-- HERO -->
-<div class="hero">
-  <div class="hero-eyebrow">AI/ML Enthusiast & Developer</div>
+<div class="hero" id="home">
+  <div class="hero-eyebrow">AI/ML Student & Developer</div>
   <h1 class="hero-name">Rishit<br><span>Vatish</span><span class="cursor"></span></h1>
   <p class="hero-tagline">
-    Building in public while learning. Currently learning Python, C++, and the math behind machine learning — one project at a time.
+    I build interactive tools with Python and machine learning. My latest housing project lets you compare the same flat across 55 Bengaluru neighbourhoods.
   </p>
   <div class="hero-cta">
     <a href="#projects" class="btn btn-primary">View my work</a>
@@ -572,13 +591,13 @@
   <div class="about-grid fade-in">
     <div class="about-text">
       <p>
-        I'm Rishit, a 18-year-old from Punjab, India — A BCA student specialising in AI/ML at Chitkara University (batch of 2026).
+        I'm Rishit, a BCA student from Malerkotla, Punjab. I study artificial intelligence and machine learning at Chitkara University.
       </p>
       <p>
-        Studying Python, C++, and the maths behind AI before classes even begin. My goal isn't just to pass exams; I want to actually build things that work.
+        I started with a question. How much would a flat’s price change if you moved it across town? I used pandas to explore Bengaluru listings, tested my model against a simple price-per-square-foot estimate, and built a demo so anyone can try it.
       </p>
       <p>
-        Outside of tech, I'm into the Gym, Music, Basketball, FPS and Souls-like games, and I write original poetry.
+        Away from the keyboard, I lift weights, play basketball and write poetry. I’m also into music, shooters and Soulslike games.
       </p>
     </div>
     <div class="about-stats">
@@ -742,9 +761,30 @@
 
 <hr class="divider">
 
+<section id="certificates">
+  <div class="section-label">04 — certificates</div>
+  <h2 class="section-title">Kaggle certificates</h2>
+  <div class="credentials">
+    <a class="credential" href="https://www.kaggle.com/learn/certification/rishitvatish/intro-to-machine-learning" target="_blank" rel="noopener">
+      <span><strong>Intro to Machine Learning</strong><time datetime="2026-12-28">28 Dec 2026</time></span>
+      <span class="verify">View certificate ↗</span>
+    </a>
+    <a class="credential" href="https://www.kaggle.com/learn/certification/rishitvatish/pandas" target="_blank" rel="noopener">
+      <span><strong>Pandas</strong><time datetime="2026-12-28">28 Dec 2026</time></span>
+      <span class="verify">View certificate ↗</span>
+    </a>
+    <a class="credential" href="https://www.kaggle.com/learn/certification/rishitvatish/python" target="_blank" rel="noopener">
+      <span><strong>Python</strong><time datetime="2026-12-27">27 Dec 2026</time></span>
+      <span class="verify">View certificate ↗</span>
+    </a>
+  </div>
+</section>
+
+<hr class="divider">
+
 <!-- CONTACT -->
 <section id="contact">
-  <div class="section-label">04 — contact</div>
+  <div class="section-label">05 — contact</div>
   <h2 class="section-title fade-in">Let's connect</h2>
   <div class="contact-card fade-in">
     <p class="contact-intro">
@@ -764,7 +804,7 @@
 </section>
 
 <footer>
-  <p>built by rishit vatish — 2025 &nbsp;·&nbsp; <span style="color: var(--accent);">rv.dev</span></p>
+  <p>built by rishit vatish — 2026 &nbsp;·&nbsp; <span style="color: var(--accent);">rv.dev</span></p>
 </footer>
 
 <script>
