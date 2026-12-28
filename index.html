@@ -76,118 +76,41 @@
 
   .nav-links a:hover { color: var(--text-primary); }
 
-  /* HERO */
-  .hero {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: 8rem 2rem 4rem;
-    max-width: 760px;
-    margin: 0 auto;
-  }
-
-  .hero-eyebrow {
-    font-family: var(--mono);
-    font-size: 12px;
-    color: var(--accent);
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    margin-bottom: 1.5rem;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-
-  .hero-eyebrow::before {
-    content: '';
-    display: inline-block;
-    width: 24px;
-    height: 1px;
-    background: var(--accent);
-  }
-
-  .hero-name {
-    font-size: clamp(2.8rem, 6vw, 4.5rem);
-    font-weight: 600;
-    line-height: 1.1;
-    letter-spacing: -0.03em;
-    margin-bottom: 1rem;
-    color: var(--text-primary);
-  }
-
-  .hero-name span {
-    color: var(--accent);
-  }
-
-  .hero-tagline {
-    font-size: 1.1rem;
-    color: var(--text-secondary);
-    max-width: 520px;
-    margin-bottom: 2.5rem;
-    line-height: 1.8;
-  }
-
-  .hero-cta {
-    display: flex;
-    gap: 1rem;
-    flex-wrap: wrap;
-  }
-
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 0.65rem 1.4rem;
-    font-size: 13px;
-    font-weight: 500;
-    border-radius: 6px;
-    text-decoration: none;
-    letter-spacing: 0.02em;
-    transition: all 0.2s;
-    cursor: pointer;
-    border: none;
-  }
-
-  .btn-primary {
-    background: var(--accent);
-    color: #fff;
-  }
-
-  .btn-primary:hover {
-    background: #6a5ce8;
-    transform: translateY(-1px);
-  }
-
-  .btn-outline {
-    background: transparent;
-    color: var(--text-secondary);
-    border: 1px solid var(--border);
-  }
-
-  .btn-outline:hover {
-    border-color: var(--border-hover);
-    color: var(--text-primary);
-    transform: translateY(-1px);
-  }
-
-  .hero-scroll {
-    margin-top: 4rem;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-family: var(--mono);
-    font-size: 11px;
-    color: var(--text-muted);
-    letter-spacing: 0.08em;
-  }
-
-  .scroll-line {
-    width: 40px;
-    height: 1px;
-    background: var(--text-muted);
-  }
-
+  /* Eclipse */
+  :root {--bg:#06050e;--bg-card:#100e1c;--bg-subtle:#151225;--border:#292639;--border-hover:#62588d;--accent:#b8a5ff;--text-secondary:#bbb8cc;--text-muted:#9590ab}
+  nav {background:#060511f2; padding:1.15rem 6%;border-color:#ffffff14;backdrop-filter:none}
+  .nav-logo{font:600 25px var(--sans);letter-spacing:-1.5px;color:white}
+  .nav-logo span{color:var(--accent)}
+  .nav-links{align-items:center}
+  .nav-links a{color:#dbd9ea}
+  .nav-links a:hover{color:var(--accent)}
+  .hero{height:100svh;min-height:640px;display:grid;place-items:center;position:relative;isolation:isolate;overflow:hidden;text-align:center;background:radial-gradient(ellipse 67% 79% at 50% 101%,#7041c9 0%,#362265 42%,#120e2b 72%,#060511 100%)}
+  .intro{padding:0 20px;position:relative;z-index:2;transform:translateY(-2vh)}
+  .hero-eyebrow{color:#d0c4ff;font:500 clamp(10px,1vw,13px) var(--mono);text-transform:uppercase;letter-spacing:.23em}
+  .hero-name{color:#fbfaff;font:600 clamp(60px,10vw,166px)/1.1 var(--sans);letter-spacing:-.075em;padding-right:.07em;margin:1.3rem auto 1rem}
+  .hero-tagline{max-width:31em;margin:auto;font-size:clamp(16px,1.4vw,22px);color:#dedbed;line-height:1.55;text-wrap:balance}
+  .hero-cta{margin:2rem auto 0;display:flex;justify-content:center}
+  .btn{display:inline-flex;align-items:center;gap:1rem;font:600 14px var(--sans);text-decoration:none;padding:1rem 1.6rem;border-radius:8px;background:#f5f2ff;color:#130d27;transition:transform .22s,background .22s}
+  .btn:hover{transform:translateY(-3px);background:#d9ccff}
+  .planet{position:absolute;top:82%;left:-36%;width:172%;height:68%;border-radius:50%;background:linear-gradient(#412075 0%,#180e32 3%,#090716 11%,#06050e 24%);border-top:3px solid #f7eeff;box-shadow:0 -2px 7px #fff,0 -6px 18px #d8baff,0 -17px 42px #9454ff,0 -38px 96px #8f48ff91,inset 0 8px 24px #8844f950}
+  .flare{position:absolute;top:74%;width:68%;height:16%;left:16%;background:radial-gradient(ellipse,#fff 0%,#c8a5ff80 16%,transparent 65%);animation:breathe 7s ease-in-out infinite alternate}
+  .sky{position:absolute;inset:0;pointer-events:none}
+  .sky i{position:absolute;display:block;border-radius:50%;background:#e4ddff}
+  .shimmer{animation:twinkle 4s ease-in-out alternate infinite}
+  .meteor{position:absolute;width:clamp(75px,11vw,180px);height:1px;background:linear-gradient(90deg,#f3eeff,transparent);opacity:0;top:12%;left:86%;animation:streak 10s 1s infinite}
+  .second{top:20%;left:24%;animation-delay:6s}
+  .motion{position:absolute;right:5%;bottom:22px;color:#c7bddf;font:12px var(--mono);border:0;background:none;padding:12px;cursor:pointer;z-index:3}
+  .paused .sky,.paused .flare,.paused .meteor,.offscreen *{animation-play-state:paused!important}
+  @keyframes streak{0%{opacity:0;transform:rotate(-29deg) translateX(10vw)}3%{opacity:.9}13%,100%{opacity:0;transform:rotate(-29deg) translateX(-29vw)}}
+  @keyframes breathe{from{opacity:.46;transform:scaleX(.75)}to{opacity:.95;transform:scaleX(1.15)}}
+  @keyframes twinkle{from{opacity:.22}to{opacity:1}}
+  @keyframes arrive{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  .intro>*{animation:arrive .65s ease-out backwards}
+  .intro h1{animation-delay:.07s}.intro p{animation-delay:.14s}.hero-cta{animation-delay:.21s}
+  section[id]{scroll-margin-top:52px}
+  a:focus-visible,button:focus-visible{outline:2px solid #cfbeff;outline-offset:5px}
+  @media(max-width:640px){.hero{min-height:625px}.hero-name{font-size:13.7vw}.hero-eyebrow{letter-spacing:.13em}.hero-tagline{max-width:21em}.planet{width:222%;left:-61%;top:80%;height:54%}.flare{top:72%}.intro{transform:none}.nav-links{gap:12px}.nav-links a{font-size:12px}.motion{bottom:8px}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.intro>*{animation:none}*{transition:none!important}}
   /* SECTIONS */
   section {
     padding: 6rem 2rem;
@@ -491,22 +414,6 @@
     margin: 0 auto;
   }
 
-  /* CURSOR BLINK */
-  .cursor {
-    display: inline-block;
-    width: 2px;
-    height: 1em;
-    background: var(--accent);
-    margin-left: 4px;
-    vertical-align: middle;
-    animation: blink 1s step-end infinite;
-  }
-
-  @keyframes blink {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0; }
-  }
-
   /* FADE IN */
   .fade-in {
     opacity: 0;
@@ -540,7 +447,7 @@
   @media (max-width: 640px) {
     nav { padding: 1rem 1.25rem; }
     .nav-links { gap: 1.25rem; }
-    .hero { padding: 7rem 1.25rem 3rem; }
+
     section { padding: 4rem 1.25rem; }
     .about-grid { grid-template-columns: 1fr; }
     .contact-card { padding: 1.75rem 1.25rem; }
@@ -548,14 +455,14 @@
 
   @media (prefers-reduced-motion: reduce) {
     .fade-in { opacity: 1; transform: none; transition: none; }
-    .cursor { animation: none; }
+
   }
 </style>
 </head>
 <body>
 
 <nav>
-  <a href="#home" class="nav-logo">rv.dev</a>
+  <a href="#home" class="nav-logo" aria-label="Rishit Vatish home">rv<span>.</span></a>
   <ul class="nav-links">
     <li><a href="#about">about</a></li>
     <li><a href="#skills">skills</a></li>
@@ -565,24 +472,18 @@
   </ul>
 </nav>
 
-<!-- HERO -->
-<div class="hero" id="home">
-  <div class="hero-eyebrow">AI/ML Student & Developer</div>
-  <h1 class="hero-name">Rishit<br><span>Vatish</span><span class="cursor"></span></h1>
-  <p class="hero-tagline">
-    I build interactive tools with Python and machine learning. My latest housing project lets you compare the same flat across 55 Bengaluru neighbourhoods.
-  </p>
-  <div class="hero-cta">
-    <a href="#projects" class="btn btn-primary">View my work</a>
-    <a href="#contact" class="btn btn-outline">Get in touch</a>
+<div class="hero paused" id="home">
+  <div class="sky" aria-hidden="true"></div><div class="sky shimmer" aria-hidden="true"></div>
+  <div class="meteor" aria-hidden="true"></div><div class="meteor second" aria-hidden="true"></div>
+  <div class="planet" aria-hidden="true"></div><div class="flare" aria-hidden="true"></div>
+  <div class="intro">
+    <div class="hero-eyebrow">Punjab, India &nbsp; / &nbsp; AI + ML</div>
+    <h1 class="hero-name">Rishit Vatish</h1>
+    <p class="hero-tagline">I build interactive tools with Python and machine learning. Explore how neighbourhoods shape home prices.</p>
+    <div class="hero-cta"><a href="#projects" class="btn">Explore projects <span aria-hidden="true">↓</span></a></div>
   </div>
-  <div class="hero-scroll">
-    <span class="scroll-line"></span>
-    scroll to explore
-  </div>
+  <button class="motion" hidden>Play motion</button>
 </div>
-
-<hr class="divider">
 
 <!-- ABOUT -->
 <section id="about">
@@ -623,7 +524,7 @@
       </div>
       <div class="stat-row">
         <span class="stat-label">status</span>
-        <span class="stat-value" style="color: #7c6dfa;">Building in public ↗</span>
+        <span class="stat-value" style="color: var(--accent);">Building in public ↗</span>
       </div>
     </div>
   </div>
@@ -723,7 +624,7 @@
     </article>
 
 
-    <a href="#" class="project-card">
+    <a href="https://github.com/Rishi1v/rishi1v.github.io" class="project-card">
       <div class="project-header">
         <span class="project-title">Personal Portfolio</span>
         <span class="project-status">live</span>
@@ -826,15 +727,29 @@
 
   document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
 
-  document.querySelectorAll('a[href^="#"]').forEach(a => {
-    a.addEventListener('click', e => {
-      e.preventDefault();
-      const target = document.querySelector(a.getAttribute('href'));
-      if (target) target.scrollIntoView({ behavior: 'smooth' });
-    });
+  const hero=document.querySelector('.hero'), motion=hero.querySelector('.motion');
+  let seed=42;
+  function rand(){return (seed=seed*16807%2147483647)/2147483647}
+  hero.querySelectorAll('.sky').forEach((layer,index)=>{
+    const stars=document.createDocumentFragment();
+    for(let i=0;i<(index?85:195);i++){
+      const star=document.createElement('i'),size=.65+rand()**4*1.9;
+      star.style.cssText='left:'+rand()*100+'%;top:'+rand()*86+'%;width:'+size+'px;height:'+size+'px;opacity:' + (.18+rand()*.76);
+      stars.append(star);
+    }
+    layer.append(stars);
   });
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+  let play=!reduced.matches;
+  function sync(){
+    hero.classList.toggle('paused',!play);
+    motion.textContent=play?'Ⅱ Pause motion':'▷ Play motion';
+  }
+  motion.hidden=false;sync();
+  motion.onclick=()=>{play=!play;sync()};
+  reduced.onchange=()=>{play=!reduced.matches;sync()};
+  new IntersectionObserver(([entry])=>hero.classList.toggle('offscreen',!entry.isIntersecting)).observe(hero);
 </script>
 
 </body>
 </html>
-
